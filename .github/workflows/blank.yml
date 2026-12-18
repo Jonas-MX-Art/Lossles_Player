@@ -11,8 +11,8 @@
           cd "$PROJECT_DIR"
           gradle assembleDebug --no-daemon
 
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: AudioPuro-debug-apk
-          path: "**/app/build/outputs/apk/debug/*.apk"
+ - name: Upload APK
+   uses: actions/upload-artifact@v4
+   with:
+   name: AudioPuro-debug-apk
+   path: "**/app/build/outputs/apk/debug/*.apk"

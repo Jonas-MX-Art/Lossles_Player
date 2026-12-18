@@ -1,5 +1,5 @@
- - name: Build with Gradle
-        run: |
+ - name: Build with Gradle.
+   run:
           SETTINGS_FILE=$(find . -maxdepth 3 -name "settings.gradle.kts" | head -n 1)
           if [ -z "$SETTINGS_FILE" ]; then
             echo "No existe settings.gradle.kts en el repo. Archivos encontrados:"
